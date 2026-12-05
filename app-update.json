@@ -1,0 +1,11 @@
+{
+  "version": "1.7.2",
+  "platforms": ["android", "web"],
+  "announcementText": "",
+  "announcementId": "fadeww-001",
+  "announcementImageUrl": "",
+  "announcementBgColor": "#24004A",
+  "announcementTextColor": "#FFFFFF",
+  "maintenanceMode": false,
+  "maintenanceText": ""
+}
